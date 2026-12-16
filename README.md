@@ -26,3 +26,9 @@ Here are some ideas to get you started:
 
 
 [![杨小事er's github stats](https://github-readme-stats.vercel.app/api?username=Yangzhedi&show_icons=true&bg_color=320,325ab4,3d8cff&icon_color=79e5db&title_color=02c8d2&text_color=79e5db&include_all_commits=true")](https://github.com/anuraghazra/github-readme-stats)
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Yangzhedi/Yangzhedi/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Yangzhedi/Yangzhedi/output/github-contribution-grid-snake.svg">
+  <img alt="Snake moving through Yangzhedi’s GitHub contribution calendar" src="https://raw.githubusercontent.com/Yangzhedi/Yangzhedi/output/github-contribution-grid-snake.svg">
+</picture>
